@@ -10,6 +10,43 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			#header.home-header > *::before,
+			#header.home-header nav.use-middle::after {
+				display: none;
+			}
+
+			#header.home-header .content,
+			#header.home-header nav ul,
+			#header.home-header nav ul li {
+				border: 0;
+			}
+
+			#header.home-header .content .inner {
+				padding: 0;
+			}
+
+			#header.home-header nav {
+				margin-top: 1.25rem;
+				max-width: 100%;
+			}
+
+			#header.home-header nav ul {
+				flex-flow: row wrap;
+				justify-content: center;
+			}
+
+			#header.home-header nav ul li a {
+				min-width: 0;
+				padding: 0 0.85rem;
+				border-radius: 0.25rem;
+			}
+
+			#header.home-header nav ul li a:focus-visible {
+				outline: 2px solid currentColor;
+				outline-offset: -2px;
+			}
+		</style>
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -18,11 +55,7 @@
 			<div id="wrapper">
 
 				<!-- Header -->
-					<header id="header">
-						<div class="logo">
-							<span class="icon fa-gem"></span>
-							<!--<span class="image main"><img src="images/mountain.png"></span>-->						
-						</div>
+					<header id="header" class="home-header">
 						<div class="content">
 							<div class="inner">
 								<h1>Kim Fairley, PhD</h1>
